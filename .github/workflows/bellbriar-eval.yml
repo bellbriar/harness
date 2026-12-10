@@ -74,7 +74,7 @@ jobs:
           python-version: ${{ matrix.python-version }}
       # Node runs the independent JavaScript verifier in
       # tests/test_canonicalization.py (canonical form + example signatures).
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: "22"
       # Install THIS checkout, never the PyPI name: the suite tests the
@@ -111,7 +111,7 @@ jobs:
       - uses: actions/setup-python@5fda3b95a4ea91299a34e894583c3862153e4b97 # v7.0.0
         with:
           python-version: "3.13"
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: "22"
       - run: python -m pip install build "cryptography>=42"
