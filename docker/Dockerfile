@@ -20,7 +20,7 @@
 # (tests/test_part_r4.py checks). A release pins the image's digest too
 # (PREPUBLISH.md): a tag can be moved, a digest cannot. Dependabot proposes
 # new versions of both.
-FROM mcr.microsoft.com/playwright/python:v1.63.0-noble@sha256:72bd171a9ffc2b4b59532aaa6210e21014d07093120dc25528870c0b840da1f0
+FROM mcr.microsoft.com/playwright/python:v1.66.0-noble@sha256:3bf4f79ee1a783259b966e0b6f5ec2275c50090afdcb08b12bb4cc03d53396d0
 
 # The harness's dependencies first, each file checked against the hash
 # docker/requirements.txt gives it (tools/hash_requirements.py writes
